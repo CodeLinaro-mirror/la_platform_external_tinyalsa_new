@@ -44,6 +44,7 @@ tinyalsa_new_cc_library {
     name: "libtinyalsav2",
     host_supported: true,
     vendor_available: true,
+    product_available: true,
     srcs: [
         "src/mixer.c",
         "src/mixer_hw.c",
@@ -95,6 +96,7 @@ cc_library_headers {
     name: "libtinyalsav2_headers",
     export_include_dirs: ["include"],
     vendor_available: true,
+    product_available: true,
     min_sdk_version: "apex_inherit",
     host_supported: true,
 }
